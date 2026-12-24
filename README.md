@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0053-maximum-subarray](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0055-jump-game) |
+| [0322-coin-change](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0322-coin-change) |
 | [0496-next-greater-element-i](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0496-next-greater-element-i) |
 | [0611-valid-triangle-number](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0611-valid-triangle-number) |
 | [0740-delete-and-earn](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0740-delete-and-earn) |
@@ -55,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0053-maximum-subarray](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0055-jump-game) |
+| [0322-coin-change](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0322-coin-change) |
 | [0509-fibonacci-number](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0509-fibonacci-number) |
 | [0740-delete-and-earn](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0740-delete-and-earn) |
 | [0845-longest-mountain-in-array](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0845-longest-mountain-in-array) |
@@ -116,5 +118,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0322-coin-change) |
 | [1306-jump-game-iii](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/1306-jump-game-iii) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0322-coin-change) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
