@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1598-crawler-log-folder](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/1598-crawler-log-folder) |
 | [2140-solving-questions-with-brainpower](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/2140-solving-questions-with-brainpower) |
 | [2540-minimum-common-value](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/2540-minimum-common-value) |
+| [2770-maximum-number-of-jumps-to-reach-the-last-index](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/2770-maximum-number-of-jumps-to-reach-the-last-index) |
 ## Hash Table
 |  |
 | ------- |
@@ -58,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1388-pizza-with-3n-slices](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/1388-pizza-with-3n-slices) |
 | [2140-solving-questions-with-brainpower](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/2140-solving-questions-with-brainpower) |
 | [2320-count-number-of-ways-to-place-houses](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/2320-count-number-of-ways-to-place-houses) |
+| [2770-maximum-number-of-jumps-to-reach-the-last-index](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/2770-maximum-number-of-jumps-to-reach-the-last-index) |
 ## Enumeration
 |  |
 | ------- |
