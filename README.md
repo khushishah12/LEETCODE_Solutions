@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0977-squares-of-a-sorted-array](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1094-car-pooling](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/1094-car-pooling) |
 | [1306-jump-game-iii](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/1306-jump-game-iii) |
+| [1326-minimum-number-of-taps-to-open-to-water-a-garden](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/1326-minimum-number-of-taps-to-open-to-water-a-garden) |
 | [1388-pizza-with-3n-slices](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/1388-pizza-with-3n-slices) |
 | [1598-crawler-log-folder](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/1598-crawler-log-folder) |
 | [2140-solving-questions-with-brainpower](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/2140-solving-questions-with-brainpower) |
@@ -47,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0055-jump-game](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0055-jump-game) |
 | [0611-valid-triangle-number](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0611-valid-triangle-number) |
+| [1326-minimum-number-of-taps-to-open-to-water-a-garden](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/1326-minimum-number-of-taps-to-open-to-water-a-garden) |
 | [1388-pizza-with-3n-slices](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/1388-pizza-with-3n-slices) |
 ## Dynamic Programming
 |  |
@@ -56,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0509-fibonacci-number) |
 | [0740-delete-and-earn](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0740-delete-and-earn) |
 | [0845-longest-mountain-in-array](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0845-longest-mountain-in-array) |
+| [1326-minimum-number-of-taps-to-open-to-water-a-garden](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/1326-minimum-number-of-taps-to-open-to-water-a-garden) |
 | [1388-pizza-with-3n-slices](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/1388-pizza-with-3n-slices) |
 | [2140-solving-questions-with-brainpower](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/2140-solving-questions-with-brainpower) |
 | [2320-count-number-of-ways-to-place-houses](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/2320-count-number-of-ways-to-place-houses) |
