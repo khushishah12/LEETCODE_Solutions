@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0322-coin-change](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0322-coin-change) |
 | [0377-combination-sum-iv](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0377-combination-sum-iv) |
 | [0416-partition-equal-subset-sum](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0416-partition-equal-subset-sum) |
+| [0474-ones-and-zeroes](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0474-ones-and-zeroes) |
 | [0494-target-sum](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0494-target-sum) |
 | [0496-next-greater-element-i](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0496-next-greater-element-i) |
 | [0518-coin-change-ii](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0518-coin-change-ii) |
@@ -66,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0343-integer-break](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0343-integer-break) |
 | [0377-combination-sum-iv](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0377-combination-sum-iv) |
 | [0416-partition-equal-subset-sum](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0416-partition-equal-subset-sum) |
+| [0474-ones-and-zeroes](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0474-ones-and-zeroes) |
 | [0494-target-sum](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0509-fibonacci-number) |
 | [0518-coin-change-ii](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0518-coin-change-ii) |
@@ -84,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0474-ones-and-zeroes](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0474-ones-and-zeroes) |
 | [1598-crawler-log-folder](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/1598-crawler-log-folder) |
 ## Stack
 |  |
@@ -141,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0279-perfect-squares](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0416-partition-equal-subset-sum) |
+| [0474-ones-and-zeroes](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0474-ones-and-zeroes) |
 | [0494-target-sum](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0518-coin-change-ii) |
 | [1049-last-stone-weight-ii](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/1049-last-stone-weight-ii) |
@@ -154,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0416-partition-equal-subset-sum) |
+| [0474-ones-and-zeroes](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0474-ones-and-zeroes) |
 | [0494-target-sum](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0494-target-sum) |
 | [1049-last-stone-weight-ii](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/1049-last-stone-weight-ii) |
 ## Backtracking
