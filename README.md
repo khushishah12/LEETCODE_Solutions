@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0740-delete-and-earn](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0740-delete-and-earn) |
 | [0845-longest-mountain-in-array](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0845-longest-mountain-in-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0977-squares-of-a-sorted-array) |
+| [1049-last-stone-weight-ii](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/1049-last-stone-weight-ii) |
 | [1094-car-pooling](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/1094-car-pooling) |
 | [1306-jump-game-iii](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/1306-jump-game-iii) |
 | [1326-minimum-number-of-taps-to-open-to-water-a-garden](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/1326-minimum-number-of-taps-to-open-to-water-a-garden) |
@@ -70,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0518-coin-change-ii](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0518-coin-change-ii) |
 | [0740-delete-and-earn](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0740-delete-and-earn) |
 | [0845-longest-mountain-in-array](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0845-longest-mountain-in-array) |
+| [1049-last-stone-weight-ii](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/1049-last-stone-weight-ii) |
 | [1326-minimum-number-of-taps-to-open-to-water-a-garden](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/1326-minimum-number-of-taps-to-open-to-water-a-garden) |
 | [1388-pizza-with-3n-slices](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/1388-pizza-with-3n-slices) |
 | [2140-solving-questions-with-brainpower](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/2140-solving-questions-with-brainpower) |
@@ -141,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0416-partition-equal-subset-sum](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0518-coin-change-ii) |
+| [1049-last-stone-weight-ii](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/1049-last-stone-weight-ii) |
 ## Complete Knapsack
 |  |
 | ------- |
@@ -152,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0494-target-sum) |
+| [1049-last-stone-weight-ii](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/1049-last-stone-weight-ii) |
 ## Backtracking
 |  |
 | ------- |
