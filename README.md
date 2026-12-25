@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0055-jump-game) |
 | [0279-perfect-squares](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0322-coin-change) |
+| [0343-integer-break](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0343-integer-break) |
 | [0377-combination-sum-iv](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0377-combination-sum-iv) |
 | [0509-fibonacci-number](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0509-fibonacci-number) |
 | [0518-coin-change-ii](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0518-coin-change-ii) |
@@ -108,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0279-perfect-squares](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0279-perfect-squares) |
+| [0343-integer-break](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0343-integer-break) |
 | [0509-fibonacci-number](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0509-fibonacci-number) |
 ## Recursion
 |  |
