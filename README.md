@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0055-jump-game) |
 | [0322-coin-change](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0322-coin-change) |
 | [0377-combination-sum-iv](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0377-combination-sum-iv) |
+| [0416-partition-equal-subset-sum](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0416-partition-equal-subset-sum) |
 | [0496-next-greater-element-i](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0496-next-greater-element-i) |
 | [0518-coin-change-ii](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0518-coin-change-ii) |
 | [0611-valid-triangle-number](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0611-valid-triangle-number) |
@@ -62,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0322-coin-change](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0322-coin-change) |
 | [0343-integer-break](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0343-integer-break) |
 | [0377-combination-sum-iv](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0377-combination-sum-iv) |
+| [0416-partition-equal-subset-sum](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0416-partition-equal-subset-sum) |
 | [0509-fibonacci-number](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0509-fibonacci-number) |
 | [0518-coin-change-ii](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0518-coin-change-ii) |
 | [0740-delete-and-earn](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0740-delete-and-earn) |
@@ -134,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0279-perfect-squares](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0322-coin-change) |
+| [0416-partition-equal-subset-sum](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0416-partition-equal-subset-sum) |
 | [0518-coin-change-ii](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0518-coin-change-ii) |
 ## Complete Knapsack
 |  |
@@ -141,4 +144,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0279-perfect-squares](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0322-coin-change) |
 | [0518-coin-change-ii](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0518-coin-change-ii) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0416-partition-equal-subset-sum) |
 <!---LeetCode Topics End-->
