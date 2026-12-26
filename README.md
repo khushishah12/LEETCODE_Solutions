@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2140-solving-questions-with-brainpower](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/2140-solving-questions-with-brainpower) |
 | [2320-count-number-of-ways-to-place-houses](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/2320-count-number-of-ways-to-place-houses) |
 | [2770-maximum-number-of-jumps-to-reach-the-last-index](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/2770-maximum-number-of-jumps-to-reach-the-last-index) |
+| [2787-ways-to-express-an-integer-as-sum-of-powers](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/2787-ways-to-express-an-integer-as-sum-of-powers) |
 | [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/2915-length-of-the-longest-subsequence-that-sums-to-target) |
 ## Enumeration
 |  |
