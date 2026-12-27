@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0496-next-greater-element-i) |
 | [0518-coin-change-ii](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0518-coin-change-ii) |
 | [0611-valid-triangle-number](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0611-valid-triangle-number) |
+| [0673-number-of-longest-increasing-subsequence](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [0740-delete-and-earn](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0740-delete-and-earn) |
 | [0845-longest-mountain-in-array](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0845-longest-mountain-in-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0977-squares-of-a-sorted-array) |
@@ -75,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0494-target-sum](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0509-fibonacci-number) |
 | [0518-coin-change-ii](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0518-coin-change-ii) |
+| [0673-number-of-longest-increasing-subsequence](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [0740-delete-and-earn](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0740-delete-and-earn) |
 | [0845-longest-mountain-in-array](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0845-longest-mountain-in-array) |
 | [1049-last-stone-weight-ii](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/1049-last-stone-weight-ii) |
@@ -177,4 +179,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0300-longest-increasing-subsequence) |
+| [0673-number-of-longest-increasing-subsequence](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0673-number-of-longest-increasing-subsequence) |
+## Binary Indexed Tree
+|  |
+| ------- |
+| [0673-number-of-longest-increasing-subsequence](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0673-number-of-longest-increasing-subsequence) |
+## Segment Tree
+|  |
+| ------- |
+| [0673-number-of-longest-increasing-subsequence](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0673-number-of-longest-increasing-subsequence) |
 <!---LeetCode Topics End-->
