@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0740-delete-and-earn](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0740-delete-and-earn) |
 | [0845-longest-mountain-in-array](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0845-longest-mountain-in-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0977-squares-of-a-sorted-array) |
+| [1048-longest-string-chain](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/1048-longest-string-chain) |
 | [1049-last-stone-weight-ii](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/1049-last-stone-weight-ii) |
 | [1094-car-pooling](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/1094-car-pooling) |
 | [1306-jump-game-iii](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/1306-jump-game-iii) |
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0496-next-greater-element-i](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0496-next-greater-element-i) |
 | [0740-delete-and-earn](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0740-delete-and-earn) |
+| [1048-longest-string-chain](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/1048-longest-string-chain) |
 | [2540-minimum-common-value](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/2540-minimum-common-value) |
 ## Two Pointers
 |  |
@@ -42,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0611-valid-triangle-number](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0611-valid-triangle-number) |
 | [0845-longest-mountain-in-array](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0845-longest-mountain-in-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0977-squares-of-a-sorted-array) |
+| [1048-longest-string-chain](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/1048-longest-string-chain) |
 | [2540-minimum-common-value](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/2540-minimum-common-value) |
 ## Binary Search
 |  |
@@ -54,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0611-valid-triangle-number](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0611-valid-triangle-number) |
 | [0977-squares-of-a-sorted-array](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0977-squares-of-a-sorted-array) |
+| [1048-longest-string-chain](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/1048-longest-string-chain) |
 | [1094-car-pooling](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/1094-car-pooling) |
 ## Greedy
 |  |
@@ -81,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0673-number-of-longest-increasing-subsequence](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [0740-delete-and-earn](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0740-delete-and-earn) |
 | [0845-longest-mountain-in-array](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0845-longest-mountain-in-array) |
+| [1048-longest-string-chain](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/1048-longest-string-chain) |
 | [1049-last-stone-weight-ii](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/1049-last-stone-weight-ii) |
 | [1326-minimum-number-of-taps-to-open-to-water-a-garden](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/1326-minimum-number-of-taps-to-open-to-water-a-garden) |
 | [1388-pizza-with-3n-slices](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/1388-pizza-with-3n-slices) |
@@ -97,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0474-ones-and-zeroes](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0474-ones-and-zeroes) |
+| [1048-longest-string-chain](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/1048-longest-string-chain) |
 | [1598-crawler-log-folder](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/1598-crawler-log-folder) |
 ## Stack
 |  |
