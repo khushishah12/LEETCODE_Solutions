@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1326-minimum-number-of-taps-to-open-to-water-a-garden](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/1326-minimum-number-of-taps-to-open-to-water-a-garden) |
 | [1388-pizza-with-3n-slices](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/1388-pizza-with-3n-slices) |
 | [1598-crawler-log-folder](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/1598-crawler-log-folder) |
+| [1626-best-team-with-no-conflicts](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/1626-best-team-with-no-conflicts) |
 | [2140-solving-questions-with-brainpower](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/2140-solving-questions-with-brainpower) |
 | [2540-minimum-common-value](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/2540-minimum-common-value) |
 | [2770-maximum-number-of-jumps-to-reach-the-last-index](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/2770-maximum-number-of-jumps-to-reach-the-last-index) |
@@ -61,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0977-squares-of-a-sorted-array](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1048-longest-string-chain](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/1048-longest-string-chain) |
 | [1094-car-pooling](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/1094-car-pooling) |
+| [1626-best-team-with-no-conflicts](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/1626-best-team-with-no-conflicts) |
 ## Greedy
 |  |
 | ------- |
@@ -92,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1218-longest-arithmetic-subsequence-of-given-difference](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/1218-longest-arithmetic-subsequence-of-given-difference) |
 | [1326-minimum-number-of-taps-to-open-to-water-a-garden](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/1326-minimum-number-of-taps-to-open-to-water-a-garden) |
 | [1388-pizza-with-3n-slices](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/1388-pizza-with-3n-slices) |
+| [1626-best-team-with-no-conflicts](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/1626-best-team-with-no-conflicts) |
 | [2140-solving-questions-with-brainpower](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/2140-solving-questions-with-brainpower) |
 | [2320-count-number-of-ways-to-place-houses](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/2320-count-number-of-ways-to-place-houses) |
 | [2770-maximum-number-of-jumps-to-reach-the-last-index](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/2770-maximum-number-of-jumps-to-reach-the-last-index) |
@@ -192,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0300-longest-increasing-subsequence](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0300-longest-increasing-subsequence) |
 | [0334-increasing-triplet-subsequence](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0334-increasing-triplet-subsequence) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0673-number-of-longest-increasing-subsequence) |
+| [1626-best-team-with-no-conflicts](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/1626-best-team-with-no-conflicts) |
 ## Binary Indexed Tree
 |  |
 | ------- |
