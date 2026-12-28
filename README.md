@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1048-longest-string-chain](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/1048-longest-string-chain) |
 | [1049-last-stone-weight-ii](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/1049-last-stone-weight-ii) |
 | [1094-car-pooling](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/1094-car-pooling) |
+| [1218-longest-arithmetic-subsequence-of-given-difference](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/1218-longest-arithmetic-subsequence-of-given-difference) |
 | [1306-jump-game-iii](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/1306-jump-game-iii) |
 | [1326-minimum-number-of-taps-to-open-to-water-a-garden](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/1326-minimum-number-of-taps-to-open-to-water-a-garden) |
 | [1388-pizza-with-3n-slices](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/1388-pizza-with-3n-slices) |
@@ -37,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0496-next-greater-element-i) |
 | [0740-delete-and-earn](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0740-delete-and-earn) |
 | [1048-longest-string-chain](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/1048-longest-string-chain) |
+| [1218-longest-arithmetic-subsequence-of-given-difference](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/1218-longest-arithmetic-subsequence-of-given-difference) |
 | [2540-minimum-common-value](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/2540-minimum-common-value) |
 ## Two Pointers
 |  |
@@ -87,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0845-longest-mountain-in-array](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0845-longest-mountain-in-array) |
 | [1048-longest-string-chain](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/1048-longest-string-chain) |
 | [1049-last-stone-weight-ii](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/1049-last-stone-weight-ii) |
+| [1218-longest-arithmetic-subsequence-of-given-difference](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/1218-longest-arithmetic-subsequence-of-given-difference) |
 | [1326-minimum-number-of-taps-to-open-to-water-a-garden](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/1326-minimum-number-of-taps-to-open-to-water-a-garden) |
 | [1388-pizza-with-3n-slices](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/1388-pizza-with-3n-slices) |
 | [2140-solving-questions-with-brainpower](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/2140-solving-questions-with-brainpower) |
