@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0053-maximum-subarray](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0055-jump-game) |
+| [0096-unique-binary-search-trees](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0096-unique-binary-search-trees) |
 | [0279-perfect-squares](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0279-perfect-squares) |
 | [0300-longest-increasing-subsequence](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0322-coin-change) |
@@ -143,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0096-unique-binary-search-trees](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0096-unique-binary-search-trees) |
 | [0279-perfect-squares](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0279-perfect-squares) |
 | [0343-integer-break](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0343-integer-break) |
 | [0509-fibonacci-number](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0509-fibonacci-number) |
@@ -208,4 +210,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0673-number-of-longest-increasing-subsequence) |
+## Tree
+|  |
+| ------- |
+| [0096-unique-binary-search-trees](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0096-unique-binary-search-trees) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0096-unique-binary-search-trees](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0096-unique-binary-search-trees) |
+## Binary Tree
+|  |
+| ------- |
+| [0096-unique-binary-search-trees](https://github.com/khushishah12/LEETCODE_Solutions/tree/master/0096-unique-binary-search-trees) |
 <!---LeetCode Topics End-->
